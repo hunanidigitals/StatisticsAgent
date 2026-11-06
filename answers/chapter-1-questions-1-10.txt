@@ -1,0 +1,127 @@
+HUNANI STATISTICS
+Chapter 1 — Answer Batch 1
+Questions 1.1–1.10
+
+Note: Question 1.10 says “types of observations” without naming the classification. This answer interprets it as qualitative and quantitative observations, consistent with the surrounding chapter topics. Please check this interpretation against your class notes.
+
+1.1 Define Statistics and explain its characteristics.
+
+Answer:
+Statistics is the science of collecting, organizing, presenting, analyzing, and interpreting data to help describe a situation or make decisions.
+
+Its main characteristics are:
+1. Statistics deals with groups or aggregates of facts, not usually one isolated fact.
+2. Statistical facts are affected by many causes.
+3. Facts are expressed in numerical form, or can be counted or measured.
+4. Data are collected systematically for a stated purpose.
+5. Data are collected with a reasonable standard of accuracy.
+6. Statistical facts are placed in relation to one another so that comparisons can be made.
+
+Example: One student's test score alone is an individual fact. The scores of all students in a class can be summarized and compared statistically.
+
+1.2 Distinguish between Descriptive Statistics and Inferential Statistics.
+
+Answer:
+Descriptive statistics organizes, summarizes, and presents the data that have actually been collected. It uses tools such as tables, graphs, averages, and measures of spread.
+
+Inferential statistics uses information from a sample to estimate, predict, or draw conclusions about a larger population.
+
+Example: Calculating the average score of every student in one class is descriptive statistics. Using a sample of students to estimate the average score of all students in a school is inferential statistics.
+
+1.3 Differentiate between qualitative and quantitative data. Classify the examples.
+
+Answer:
+Qualitative data describe categories or qualities and are not measured as numerical amounts. Quantitative data are numerical counts or measurements.
+
+(i) Height measurements of students — Quantitative.
+(ii) Religions of people in a country — Qualitative.
+(iii) Likings or dislikings of 1,000 persons for a product — Qualitative.
+(iv) Incomes of government servants in a city — Quantitative.
+(v) Hair colours of 1,000 persons — Qualitative.
+
+1.4 (a) Differentiate between discrete and continuous variables.
+(b) Classify each variable.
+
+Answer:
+(a) A discrete variable takes separate, countable values, usually whole-number counts. A continuous variable is measured and can take any value within a range, including fractional or decimal values.
+
+(b)
+(i) Number of students in a class — Discrete.
+(ii) Amount of milk produced by a cow — Continuous.
+(iii) Number of heads in five coin tosses — Discrete.
+(iv) Yearly income of a clerk — Continuous.
+(v) Age of a shopkeeper — Continuous.
+(vi) Number of flowers on a tree — Discrete.
+(vii) Lifetime of a TV tube — Continuous.
+(viii) Temperature recorded hourly at a weather bureau — Continuous.
+(ix) Number of shares sold each day in a stock market — Discrete.
+(x) Weights of students in a college — Continuous.
+
+1.5 (a) Explain discrete and continuous variables.
+(b) Classify each variable.
+
+Answer:
+(a) A discrete variable has distinct, countable possible values. A continuous variable is measured and can take any value in an interval.
+
+(b)
+(i) Number of houses in a city — Discrete.
+(ii) Yearly income of a shopkeeper — Continuous.
+(iii) Number of flowers on a tree — Discrete.
+(iv) Lifetime of electric bulbs — Continuous.
+(v) Length of a roll of cloth — Continuous.
+(vi) Temperature of a patient — Continuous.
+
+1.6 Explain the following with examples.
+
+Answer:
+(i) Qualitative and quantitative data:
+Qualitative data identify a category or quality, such as a person's eye colour. Quantitative data are numerical, such as a person's height.
+
+(ii) Discrete and continuous data:
+Discrete data are countable, such as the number of books on a shelf. Continuous data are measured and may include fractions, such as the weight of a parcel.
+
+(iii) Observations:
+An observation is a recorded value or category for an item or person being studied. For example, if students' heights are studied, each student's recorded height is one observation.
+
+(iv) Variable and constant:
+A variable is a characteristic that can differ between items or people, such as age. A constant has the same value for all items under consideration, such as the number of days in a particular fixed study period.
+
+1.7 Classify the variables as discrete, continuous, or qualitative.
+
+Answer:
+(i) Monthly income of residents of Quetta — Continuous.
+(ii) Colour of toys produced by a machine — Qualitative.
+(iii) Blood pressure of a patient — Continuous.
+(iv) Maximum daily temperature of a city — Continuous.
+(v) Number of road accidents per day on a highway — Discrete.
+(vi) Workers' opinions about factory working conditions — Qualitative.
+
+1.8 (a) Differentiate between the following.
+(b) Distinguish between discrete and continuous variables.
+
+Answer:
+(a)(i) Qualitative and quantitative variables:
+A qualitative variable records a category or quality, such as religion or colour. A quantitative variable records a numerical amount, such as income or height.
+
+(a)(ii) Discrete and continuous variables:
+A discrete variable is counted and takes separate values, such as number of children. A continuous variable is measured and can take any value in a range, such as weight.
+
+(b) The distinction is the same: discrete variables are counted; continuous variables are measured and may take fractional values.
+
+1.9 Distinguish between Descriptive Statistics and Inferential Statistics.
+
+Answer:
+Descriptive statistics summarizes and presents the data collected, for example by calculating the mean score of a class.
+
+Inferential statistics uses sample data to make an estimate or conclusion about a wider population, for example using a sample of voters to estimate the preference of all voters.
+
+1.10 Differentiate between types of observations, giving everyday examples.
+
+Answer:
+Interpreting “types” as qualitative and quantitative observations:
+
+A qualitative observation records a non-numerical category or quality. Examples include observing that a traffic light is red, a shirt is blue, or a student prefers tea.
+
+A quantitative observation records a number or measurement. Examples include observing that a bus carries 35 passengers, a room is 5 metres long, or the temperature is 30 degrees Celsius.
+
+A quantitative observation may be a count (discrete), such as 35 passengers, or a measurement (continuous), such as 30.5 degrees Celsius.

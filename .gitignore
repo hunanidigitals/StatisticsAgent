@@ -1,0 +1,9 @@
+# Local environment and temporary files
+.env
+.env.*
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+Thumbs.db
+.DS_Store

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <title>Hunani Statistics — Syllabus</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="syllabus-data.js" defer></script>
+  <script src="theme.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Hunani Statistics home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span>Hunani <strong>Statistics</strong></span>
+    </a>
+    <div class="header-actions"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><span class="header-note">LEARN • PRACTICE • UNDERSTAND</span></div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR STATISTICS LEARNING SPACE</p>
+        <h1 id="page-title">Build your understanding,<br><em>one chapter at a time.</em></h1>
+        <p class="intro">Explore the Shahid Jamal Part 1 and Part 2 syllabus. Choose a chapter to see its topics.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-sun"></div>
+        <div class="art-chart"><i></i><i></i><i></i><i></i><i></i><span></span></div>
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <span class="art-dot dot-one"></span><span class="art-dot dot-two"></span>
+      </div>
+    </section>
+
+    <section class="syllabus" aria-labelledby="syllabus-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">START EXPLORING</p><h2 id="syllabus-title">Your syllabus</h2></div>
+        <div class="chapter-count"><strong>13</strong><span>chapters<br>across 2 parts</span></div>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search chapters or topics" autocomplete="off"><kbd>/</kbd></label>
+        <div class="part-filter">
+          <button id="part-filter-button" class="part-filter-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="part-filter-menu"><span id="part-filter-current">All chapters</span><span class="filter-chevron" aria-hidden="true"></span></button>
+          <div id="part-filter-menu" class="part-filter-menu" role="listbox" aria-label="Filter chapters" hidden>
+            <button class="part-filter-option selected" type="button" role="option" aria-selected="true" data-filter="all">All chapters<span class="option-check" aria-hidden="true">✓</span></button>
+            <button class="part-filter-option" type="button" role="option" aria-selected="false" data-filter="1">Part I<span class="option-check" aria-hidden="true">✓</span></button>
+            <button class="part-filter-option" type="button" role="option" aria-selected="false" data-filter="2">Part II<span class="option-check" aria-hidden="true">✓</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="progress-overview" aria-label="Overall study progress"><div class="progress-copy"><span class="progress-kicker">YOUR PROGRESS</span><strong id="overall-progress-label">0% complete</strong></div><div class="progress-track" role="progressbar" aria-label="Syllabus completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="overall-progress-fill"></span></div></div>
+      
+      <div id="chapter-list" class="chapter-list" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>No matching chapters or topics. Try another search.</p>
+    </section>
+
+    <aside class="coverage-note"><span class="note-icon" aria-hidden="true">i</span><p><strong>Starting with the books you have.</strong> This syllabus map reflects the chapter lists provided for Shahid Jamal Parts 1 and 2. Coverage of Commerce and university courses is still to be checked.</p></aside>
+  </main>
+
+  <footer><span>HUNANI STATISTICS</span><span>A clear start to learning statistics.</span></footer>
+</body>
+</html>
