@@ -5,6 +5,13 @@ const topic = params.get('topic') || 'Choose a topic from the syllabus';
 const partLabel = part === '2' ? 'Part II' : 'Part I';
 const chapters = window.hunaniChapters;
 const chapterData = chapters.find(item => item.part === Number(part) && item.number === Number(chapter));
+if (chapterData && chapterData.part === 2 && chapterData.number === 1) {
+  const solverLink = document.createElement('a');
+  solverLink.href = 'chapter1-solver.html';
+  solverLink.className = 'return-link';
+  solverLink.textContent = 'Open chapter calculator →';
+  document.querySelector('.topic-hero').append(solverLink);
+}
 const chapterLabel = chapterData ? chapterData.title : (chapter ? `Chapter ${chapter}` : 'Syllabus');
 const chapterMetaLabel = chapterData ? `Chapter ${chapterData.number} · ${chapterData.title}` : chapterLabel;
 document.querySelector('#topic-title').textContent = topic;
